@@ -1,4 +1,11 @@
 # Jobs&Talentz — Job Recruitment & Application Platform
+## Live Links
+
+- **Live website (frontend):** https://job-board-frontend-six-psi.vercel.app
+- **Live API (backend):** https://job-board-capstone2.onrender.com
+- **GitHub repository:** https://github.com/nnajifelicity5-hash/job-board-capstone2
+
+> Note: the backend runs on a free server that sleeps when idle, so the first load can take up to a minute.
 
 **Jobs&Talentz** is a full-stack Nigerian-based Job Recruitment and Application Platform built to match the **Tech4Youth Capstone Handbook** architecture:
 
